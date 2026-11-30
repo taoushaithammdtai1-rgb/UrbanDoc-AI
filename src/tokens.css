@@ -1,0 +1,14 @@
+:root {
+  --ud-background: #F7F8FA;
+  --ud-surface: #FFFFFF;
+  --ud-text: #172A32;
+  --ud-muted: #52636D;
+  --ud-border: #DCE3E7;
+  --ud-primary: #145B55;
+  --ud-primarySoft: #E5F1EE;
+  --ud-accent: #B8DBA4;
+  --ud-danger: #B42318;
+  --ud-warning: #946200;
+  --ud-font: Inter, system-ui, sans-serif;
+  --ud-radius: 10px;
+}
